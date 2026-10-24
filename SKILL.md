@@ -1,6 +1,6 @@
 ---
 name: xxd-panel-286
-description: "Create XXD Panel 286 raster artwork: a faithful photograph paired with one small pastel surreal emblem, naive-pop line and risograph grain. Accepts one image or a directory batch and supports top-bottom, left-right, design-only and four-device wallpaper outputs; multiple ratios or exact sizes; prompt-generated, user-exact or text-free typography. Use whenever the user invokes xxd-panel-286 or asks for this 粉彩图腾 style."
+description: "XXD Panel 286｜Pastel Totem: keeps the photo and turns the one image most worth keeping into a small pastel surreal totem, like a private collector's badge or a dream emblem — light, slightly naive and a little strange, with rounded simplified forms, gently wobbly irregular lines and a few stars, plants, ribbons, geometric signs or tiny objects circling the single core — in coloured pencil, crayon, gouache, screen-print and risograph textures with paper grain and offset colour, in a soft pastel palette of grey rose, misty blue, cream, mint, soft violet, peach, coral and pale yellow from the photo, small in extreme whitespace with thin, light fashion-editorial lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-286 or asks for a pastel surreal emblem, dreamy naive-pop symbol or risograph totem from a photo."
 ---
 
 # XXD Panel 286

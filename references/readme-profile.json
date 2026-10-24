@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 286｜Pastel Totem: keeps the photo and turns the one image most worth keeping into a small pastel surreal totem, like a private collector's badge or a dream emblem — light, slightly naive and a little strange, with rounded simplified forms, gently wobbly irregular lines and a few stars, plants, ribbons, geometric signs or tiny objects circling the single core — in coloured pencil, crayon, gouache, screen-print and risograph textures with paper grain and offset colour, in a soft pastel palette of grey rose, misty blue, cream, mint, soft violet, peach, coral and pale yellow from the photo, small in extreme whitespace with thin, light fashion-editorial lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-286 or asks for a pastel surreal emblem, dreamy naive-pop symbol or risograph totem from a photo.",
+  "short_description": "粉彩图腾：把照片里最值得留下的意象收成一枚轻盈、略奇异的粉彩梦境小图腾",
+  "zh-CN": {
+    "name": "粉彩图腾",
+    "tagline": "把照片里最值得留下的一个意象，收成一枚轻盈、略带奇异感的粉彩小图腾。",
+    "look": "原照片保留；只挑出一个核心意象，用简化、圆润、略稚拙的手绘画出来，线条轻微抖动、不完全规则，像某个人的私人收藏徽章或梦境标志。周围可以有少量星辰、植物、丝带、几何符号或微型物件，但都绕着这一个核心。用彩铅、蜡笔、水粉、丝网和 Risograph 的质感，留着纸纹、套色偏移和边缘误差。颜色是灰玫瑰粉、雾蓝、奶油白、薄荷绿、柔紫、蜜桃、珊瑚红、淡黄这样不甜腻的粉彩。图腾小、留白大，配纤细轻盈、有时装编辑感的小字。",
+    "traits": ["粉彩超现实", "稚拙波普", "梦境徽章", "手工印刷", "小符号"],
+    "good": [
+      "带一点梦幻或故事感的单一对象：一只兔子、一朵郁金香、一盏路灯、一个旋转木马",
+      "颜色柔和、适合粉彩化的照片：海边、甜点、花店、黄昏的天空",
+      "想做成私人徽章、杂志小图形或个人品牌标志的照片"
+    ],
+    "poor": [
+      "严肃、冷峻或需要真实质感的照片：工业设备、新闻纪实、证件照",
+      "元素很多、想全部保留的场景，只会留下一个核心",
+      "想要商业图标、卡通 IP、3D 或光滑矢量效果的需求"
+    ]
+  },
+  "en": {
+    "name": "Pastel Totem",
+    "tagline": "Turns the one image in your photo most worth keeping into a light, slightly strange pastel totem.",
+    "look": "Your photo stays; one core image is chosen and drawn in simplified, rounded, slightly naive hand-drawn forms with gently wobbly, irregular lines, like someone's private collector's badge or a dream emblem. A few stars, plants, ribbons, geometric signs or tiny objects may circle it, but always around that single core. Coloured pencil, crayon, gouache, screen-print and risograph textures leave paper grain, offset colour and uneven edges. The palette is pastel without being sugary: grey rose, misty blue, cream, mint, soft violet, peach, coral and pale yellow. The totem is small in wide whitespace, with thin, light lettering that has a fashion-magazine feel.",
+    "traits": ["Pastel surrealism", "Naive pop", "Dream emblem", "Handmade print", "Small symbol"],
+    "good": [
+      "A single subject with a dreamy or storybook quality: a rabbit, a tulip, a street lamp, a carousel",
+      "Softly coloured photos that suit pastels: a beach, desserts, a florist, a dusk sky",
+      "Photos you want as a private badge, a small magazine graphic or a personal brand mark"
+    ],
+    "poor": [
+      "Serious, stark or texture-dependent photos: industrial equipment, news reportage, ID photos",
+      "Scenes with many elements you want kept, since only one core image remains",
+      "Requests for commercial icons, cartoon mascots, 3D or smooth vector work"
+    ]
+  },
+  "ja": {
+    "name": "パステルのトーテム",
+    "tagline": "写真の中でいちばん残したいイメージを、軽やかで少し不思議なパステルの小さなトーテムにします。",
+    "look": "元の写真は残し、核となるイメージをひとつだけ選んで、簡略化した丸い、少し素朴な手描きで描きます。線はわずかに震え、きっちりとは整わず、誰かの個人的なコレクションのバッジや夢の紋章のようです。まわりに星、植物、リボン、幾何学記号、小さな物を少し添えることもありますが、すべてその核を囲みます。色鉛筆、クレヨン、ガッシュ、シルクスクリーン、リソグラフの質感で、紙の粒、色のずれ、縁の揺らぎが残ります。色はグレイッシュローズ、霧の青、クリーム、ミント、柔らかな紫、ピーチ、コーラル、淡い黄など、甘すぎないパステルです。トーテムは小さく余白は大きく、細く軽やかでファッション誌のような小さな文字が添えられます。",
+    "traits": ["パステルのシュール", "素朴なポップ", "夢の紋章", "手刷りの質感", "小さな記号"],
+    "good": [
+      "夢や物語を感じるひとつの主役：うさぎ、チューリップ、街灯、メリーゴーランド",
+      "色がやわらかくパステルにしやすい写真：海辺、スイーツ、花屋、夕暮れの空",
+      "個人のバッジ、雑誌の小さな図版、個人ブランドのマークにしたい写真"
+    ],
+    "poor": [
+      "硬く冷たい写真や、本物の質感が必要な写真：工業設備、報道写真、証明写真",
+      "要素が多く全部残したい場面（残るのは核となるひとつだけです）",
+      "商業アイコン、キャラクター、3D、なめらかなベクターを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "파스텔 토템",
+    "tagline": "사진에서 가장 남기고 싶은 이미지 하나를 가볍고 조금 기묘한 파스텔 작은 토템으로 만듭니다.",
+    "look": "원본 사진은 남기고, 핵심 이미지 하나만 골라 단순하고 둥글며 조금 서툰 손그림으로 그립니다. 선은 살짝 떨리고 완전히 반듯하지 않아, 누군가의 개인 소장 배지나 꿈속 문장처럼 보입니다. 주변에 별, 식물, 리본, 기하학 기호, 작은 물건을 조금 둘 수 있지만 모두 그 하나의 핵심을 둘러쌉니다. 색연필, 크레용, 과슈, 실크스크린, 리소그래프 질감으로 종이 결, 색 어긋남, 가장자리 흔들림이 남습니다. 색은 회장미, 안개 파랑, 크림, 민트, 부드러운 보라, 복숭아, 코랄, 연노랑처럼 달지 않은 파스텔입니다. 토템은 작고 여백은 넓으며, 가늘고 가벼운 패션 잡지풍의 작은 글자가 붙습니다.",
+    "traits": ["파스텔 초현실", "나이브 팝", "꿈의 문장", "수작업 인쇄", "작은 심벌"],
+    "good": [
+      "꿈이나 동화 느낌이 있는 주인공 하나: 토끼, 튤립, 가로등, 회전목마",
+      "색이 부드러워 파스텔로 바꾸기 좋은 사진: 바닷가, 디저트, 꽃집, 해 질 녘 하늘",
+      "개인 배지, 잡지의 작은 그래픽, 개인 브랜드 마크로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "딱딱하고 차갑거나 실제 질감이 필요한 사진: 산업 설비, 보도 사진, 증명사진",
+      "요소가 많고 전부 남기고 싶은 장면(핵심 하나만 남습니다)",
+      "상업 아이콘, 캐릭터, 3D, 매끈한 벡터를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "طوطم الباستيل",
+    "tagline": "يحوّل أجدر صورة بالبقاء في لقطتك إلى طوطم صغير بألوان الباستيل، خفيف وفيه شيء من الغرابة.",
+    "look": "تبقى صورتك، وتُختار صورة واحدة جوهرية تُرسم بأشكال يدوية مبسّطة مستديرة فيها شيء من السذاجة، بخطوط ترتعش قليلاً وغير منتظمة تماماً، كشارة في مجموعة شخصية أو شعار من حلم. قد تدور حولها نجوم أو نباتات أو أشرطة أو رموز هندسية أو أغراض صغيرة، لكنها كلها تحيط بهذه النواة الواحدة. تترك ملامس الأقلام الملوّنة وأقلام الشمع والغواش والطباعة الحريرية والريزوغراف حبيبات الورق وانزياح الألوان وتفاوت الحواف. الألوان باستيل غير مفرطة الحلاوة: وردي رمادي وأزرق ضبابي وكريمي ونعناعي وبنفسجي ناعم وخوخي ومرجاني وأصفر فاتح. الطوطم صغير وسط فراغ واسع، مع حروف رفيعة خفيفة بروح مجلات الأزياء.",
+    "traits": ["سريالية الباستيل", "بوب ساذج", "شعار حالم", "طباعة يدوية", "رمز صغير"],
+    "good": [
+      "عنصر واحد فيه حلم أو حكاية: أرنب، زهرة توليب، عمود إنارة، دوّامة خيول",
+      "صور ناعمة الألوان تناسب الباستيل: شاطئ، حلويات، محل زهور، سماء الغسق",
+      "صور تريدها شارة خاصة أو رسماً صغيراً لمجلة أو علامة لعلامة شخصية"
+    ],
+    "poor": [
+      "صور جادة أو قاسية أو تعتمد على الملمس الحقيقي: معدات صناعية، تصوير صحفي، صور الهوية",
+      "مشاهد بعناصر كثيرة تريد إبقاءها كلها، إذ لا تبقى إلا صورة جوهرية واحدة",
+      "طلب أيقونات تجارية أو شخصيات كرتونية أو مظهر ثلاثي الأبعاد أو رسوم متجهية ناعمة"
+    ]
+  }
+}
