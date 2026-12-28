@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 286｜Pastel Totem: keeps the photo and turns the one image most worth keeping into a small pastel surreal totem, like a private collector's badge or a dream emblem — light, slightly naive and a little strange, with rounded simplified forms, gently wobbly irregular lines and a few stars, plants, ribbons, geometric signs or tiny objects circling the single core — in coloured pencil, crayon, gouache, screen-print and risograph textures with paper grain and offset colour, in a soft pastel palette of grey rose, misty blue, cream, mint, soft violet, peach, coral and pale yellow from the photo, small in extreme whitespace with thin, light fashion-editorial lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-286 or asks for a pastel surreal emblem, dreamy naive-pop symbol or risograph totem from a photo.",
-  "short_description": "粉彩图腾：把照片里最值得留下的意象收成一枚轻盈、略奇异的粉彩梦境小图腾",
+  "short_description": "星月丝带环·孔版印刷·梦境神谕牌：把照片里最值得留下的意象收成一枚轻盈、略奇异的粉彩梦境小图腾",
   "zh-CN": {
-    "name": "粉彩图腾",
+    "name": "星月丝带环·孔版印刷·梦境神谕牌",
+    "old_name": "粉彩图腾",
+    "open": "再平常的照片，都能挑出最核心的一处，画成粉彩小图腾。绕上丝带和星月，浮在纸中央。",
+    "points": [
+      {
+        "title": "丝带捆住一座码头",
+        "text": "集装箱码头那张，满场货柜收成一小堆，蓝吊架立在正中。淡粉丝带贴着海浪走，又从吊架后头绕出来，把码头整个圈在中间。又硬又重的码头被丝带一绕，看着轻了一大截。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "烤盘里挑出礼物",
+        "text": "烤牛角包那张，淡粉丝带绕着面包兜了一圈，在头顶打了个蝴蝶结。左下角还配着带星星的黄油块。就凭顶上那枚蝴蝶结，普通的早点换了身份，成了礼物。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "丝带不光是装饰，它替你圈重点：绕着谁，谁就是主角。再普通的面包，绕上一圈也像被人认真包过。画一串新家的钥匙也行，丝带打个结，就是一份搬家礼物。",
+    "trick_prompt": "提炼核心绘成粉彩手绘符号，浮在暖米白纸中央；彩铅水粉上色，围着核心加少量丝带、星月和细弧线，两侧配细字短句。",
+    "when": "日常小物或小景的照片：一块面包、几块石头，甚至码头吊车，都能收成小图腾。",
     "tagline": "把照片里最值得留下的一个意象，收成一枚轻盈、略带奇异感的粉彩小图腾。",
     "look": "原照片保留；只挑出一个核心意象，用简化、圆润、略稚拙的手绘画出来，线条轻微抖动、不完全规则，像某个人的私人收藏徽章或梦境标志。周围可以有少量星辰、植物、丝带、几何符号或微型物件，但都绕着这一个核心。用彩铅、蜡笔、水粉、丝网和 Risograph 的质感，留着纸纹、套色偏移和边缘误差。颜色是灰玫瑰粉、雾蓝、奶油白、薄荷绿、柔紫、蜜桃、珊瑚红、淡黄这样不甜腻的粉彩。图腾小、留白大，配纤细轻盈、有时装编辑感的小字。",
     "traits": ["粉彩超现实", "稚拙波普", "梦境徽章", "手工印刷", "小符号"],

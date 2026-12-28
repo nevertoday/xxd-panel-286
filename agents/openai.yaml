@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 286"
-  short_description: "粉彩图腾：把照片里最值得留下的意象收成一枚轻盈、略奇异的粉彩梦境小图腾"
+  short_description: "星月丝带环·孔版印刷·梦境神谕牌：把照片里最值得留下的意象收成一枚轻盈、略奇异的粉彩梦境小图腾"
   default_prompt: "Use $xxd-panel-286 to turn my photo into Pastel Totem artwork."
