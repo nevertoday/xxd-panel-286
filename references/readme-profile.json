@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 286｜Pastel Totem: keeps the photo and turns the one image most worth keeping into a small pastel surreal totem, like a private collector's badge or a dream emblem — light, slightly naive and a little strange, with rounded simplified forms, gently wobbly irregular lines and a few stars, plants, ribbons, geometric signs or tiny objects circling the single core — in coloured pencil, crayon, gouache, screen-print and risograph textures with paper grain and offset colour, in a soft pastel palette of grey rose, misty blue, cream, mint, soft violet, peach, coral and pale yellow from the photo, small in extreme whitespace with thin, light fashion-editorial lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-286 or asks for a pastel surreal emblem, dreamy naive-pop symbol or risograph totem from a photo.",
+  "skill_description": "XXD Panel 286｜Star-and-Moon Ribbon · Risograph Print · Dream Oracle Card: keeps the photo and turns the one image most worth keeping into a small pastel surreal totem, like a private collector's badge or a dream emblem — light, slightly naive and a little strange, with rounded simplified forms, gently wobbly irregular lines and a few stars, plants, ribbons, geometric signs or tiny objects circling the single core — in coloured pencil, crayon, gouache, screen-print and risograph textures with paper grain and offset colour, in a soft pastel palette of grey rose, misty blue, cream, mint, soft violet, peach, coral and pale yellow from the photo, small in extreme whitespace with thin, light fashion-editorial lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-286 or asks for a pastel surreal emblem, dreamy naive-pop symbol or risograph totem from a photo.",
   "short_description": "星月丝带环·孔版印刷·梦境神谕牌：把照片里最值得留下的意象收成一枚轻盈、略奇异的粉彩梦境小图腾",
   "zh-CN": {
     "name": "星月丝带环·孔版印刷·梦境神谕牌",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Pastel Totem",
+    "name": "Star-and-Moon Ribbon · Risograph Print · Dream Oracle Card",
+    "old_name": "Pastel Totem",
+    "open": "Even an everyday photo has one detail you can pick out and turn into a little pastel emblem. Add ribbon, stars and a moon, and let it float in the middle of the paper.",
+    "points": [
+      {
+        "title": "A ribbon around the port",
+        "text": "In the container port image, the sea of containers is drawn as a small cluster, with blue gantry cranes standing in the centre. A pale pink ribbon follows the waves, then loops out from behind the cranes to circle the whole port. That ribbon makes a hard, heavy port feel much lighter.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "A gift from the baking tray",
+        "text": "In the croissant image, a pale pink ribbon loops all the way around the bread and ties into a bow above it. There's also a pat of butter with a star on it in the bottom left. That bow alone turns an everyday breakfast into a gift.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "The ribbon does more than decorate: it circles the subject. Whoever or whatever it wraps around becomes the main character. Even an ordinary loaf of bread looks thoughtfully wrapped with a ribbon around it. A string of keys for a new home works too; tie a bow and it becomes a housewarming gift.",
+    "trick_prompt": "Pick out the core detail and render it as a pastel hand-drawn symbol, floating in the centre of warm off-white paper; colour it with coloured pencil and gouache, then add a small amount of ribbon, stars and a moon, plus fine arcs around the focal point, with short fine lettering on both sides.",
+    "when": "Photos of everyday objects or small scenes: a piece of bread, a few stones, even dock cranes can become little emblems.",
     "tagline": "Turns the one image in your photo most worth keeping into a light, slightly strange pastel totem.",
     "look": "Your photo stays; one core image is chosen and drawn in simplified, rounded, slightly naive hand-drawn forms with gently wobbly, irregular lines, like someone's private collector's badge or a dream emblem. A few stars, plants, ribbons, geometric signs or tiny objects may circle it, but always around that single core. Coloured pencil, crayon, gouache, screen-print and risograph textures leave paper grain, offset colour and uneven edges. The palette is pastel without being sugary: grey rose, misty blue, cream, mint, soft violet, peach, coral and pale yellow. The totem is small in wide whitespace, with thin, light lettering that has a fashion-magazine feel.",
     "traits": ["Pastel surrealism", "Naive pop", "Dream emblem", "Handmade print", "Small symbol"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "パステルのトーテム",
-    "tagline": "写真の中でいちばん残したいイメージを、軽やかで少し不思議なパステルの小さなトーテムにします。",
+    "name": "星と月のリボンの輪・リソグラフ印刷・夢のオラクルカード",
+    "old_name": "パステルのトーテム",
+    "open": "どんなありふれた写真からも、いちばん大事なところをひとつ選んで、パステル色の小さな紋章にできます。リボンと星と月を添え、紙の中央に浮かべます。",
+    "points": [
+      {
+        "title": "リボンで港をひと巻き",
+        "text": "コンテナ港の絵では、あちこちに並ぶコンテナがひとまとまりになり、青いクレーンが中央に立っています。淡いピンクのリボンは波に沿って走り、クレーンの後ろから出てきて、港全体をぐるりと囲みます。ごつくて重そうな港も、リボンをひと巻きすると、ぐっと軽やかに見えます。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "焼きたてパンの中の贈り物",
+        "text": "クロワッサンの絵では、淡いピンクのリボンがパンをひと巻きし、その上で蝶結びになっています。左下には、星の飾りがついたバターも添えられています。頭の上の蝶結びひとつで、いつもの朝ごはんが贈り物に変わります。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "リボンは飾りだけではありません。大事なところを囲み、囲まれたものが主役になります。ありふれたパンも、ひと巻きすれば、誰かが丁寧に包んでくれたように見えます。新居の鍵をひと束描くのもいいですね。リボンを結べば、引っ越し祝いになります。",
+    "trick_prompt": "いちばん大事なところを選び、パステル色の手描きの記号にまとめる。あたたかな生成り色の紙の中央に浮かべる。色鉛筆とガッシュで彩色し、まわりに少量のリボン、星、月、細い弧線を加える。左右に小さな文字で短いフレーズを添える。",
+    "when": "日用品や小さな風景の写真に。パンひとつ、石をいくつか、港のクレーンまで、小さな紋章にまとめられます。",
+    "tagline": "写真の中からいちばん残したいイメージをひとつ選び、軽やかで少し不思議なパステル色の小さな紋章にします。",
     "look": "元の写真は残し、核となるイメージをひとつだけ選んで、簡略化した丸い、少し素朴な手描きで描きます。線はわずかに震え、きっちりとは整わず、誰かの個人的なコレクションのバッジや夢の紋章のようです。まわりに星、植物、リボン、幾何学記号、小さな物を少し添えることもありますが、すべてその核を囲みます。色鉛筆、クレヨン、ガッシュ、シルクスクリーン、リソグラフの質感で、紙の粒、色のずれ、縁の揺らぎが残ります。色はグレイッシュローズ、霧の青、クリーム、ミント、柔らかな紫、ピーチ、コーラル、淡い黄など、甘すぎないパステルです。トーテムは小さく余白は大きく、細く軽やかでファッション誌のような小さな文字が添えられます。",
-    "traits": ["パステルのシュール", "素朴なポップ", "夢の紋章", "手刷りの質感", "小さな記号"],
+    "traits": ["パステル調のシュルレアリスム", "素朴なポップアート", "夢の紋章", "手刷り", "小さな記号"],
     "good": [
       "夢や物語を感じるひとつの主役：うさぎ、チューリップ、街灯、メリーゴーランド",
       "色がやわらかくパステルにしやすい写真：海辺、スイーツ、花屋、夕暮れの空",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "파스텔 토템",
-    "tagline": "사진에서 가장 남기고 싶은 이미지 하나를 가볍고 조금 기묘한 파스텔 작은 토템으로 만듭니다.",
+    "name": "별과 달 리본 고리 · 리소그래프 인쇄 · 꿈의 오라클 카드",
+    "old_name": "파스텔 토템",
+    "open": "아무리 평범한 사진도 가장 핵심적인 부분 하나를 골라 파스텔빛 작은 토템으로 그려낼 수 있어요. 리본과 별, 달을 둘러 종이 한가운데 띄워요.",
+    "points": [
+      {
+        "title": "리본에 묶인 항구",
+        "text": "컨테이너 항구 그림에서는 빼곡한 컨테이너를 작은 더미로 모으고, 파란 컨테이너 크레인이 한가운데 서 있어요. 연분홍 리본은 파도선을 따라가다가 크레인 뒤로 돌아 나와 항구 전체를 둘러싸요. 단단하고 묵직한 항구가 리본에 한 번 감기자 한결 가벼워 보여요.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "오븐 팬 속 선물",
+        "text": "오븐 팬 위의 크루아상 그림에는 연분홍 리본이 빵을 한 바퀴 감싸고, 위쪽에서 나비 모양 매듭을 지어요. 왼쪽 아래에는 별 모양이 그려진 버터 조각도 놓여 있어요. 꼭대기의 나비 모양 매듭 하나만으로 평범한 아침 빵이 선물로 바뀌어요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "리본은 장식에 그치지 않고 핵심을 둘러 표시해요. 무엇을 감싸느냐에 따라 그게 주인공이 돼요. 평범한 빵도 한 바퀴 감싸면 누군가 정성껏 포장한 것처럼 보여요. 새집 열쇠 꾸러미를 그려도 좋아요. 리본 매듭 하나면 이사 선물이 돼요.",
+    "trick_prompt": "핵심을 추려 파스텔 손그림 기호로 그리고, 따뜻한 우윳빛 종이 한가운데 띄우기; 색연필과 과슈로 채색하고, 핵심을 둘러 리본과 별과 달과 가는 호를 조금 더하기, 양옆에 가는 글씨로 짧은 문구 넣기.",
+    "when": "일상 소품이나 작은 풍경 사진에 잘 어울려요. 빵 한 개, 돌 몇 개, 심지어 컨테이너 부두의 크레인도 작은 토템으로 정리할 수 있어요.",
+    "tagline": "사진에서 가장 간직할 만한 이미지를 하나 골라, 가볍고 조금 낯선 파스텔 토템으로 담아내요.",
     "look": "원본 사진은 남기고, 핵심 이미지 하나만 골라 단순하고 둥글며 조금 서툰 손그림으로 그립니다. 선은 살짝 떨리고 완전히 반듯하지 않아, 누군가의 개인 소장 배지나 꿈속 문장처럼 보입니다. 주변에 별, 식물, 리본, 기하학 기호, 작은 물건을 조금 둘 수 있지만 모두 그 하나의 핵심을 둘러쌉니다. 색연필, 크레용, 과슈, 실크스크린, 리소그래프 질감으로 종이 결, 색 어긋남, 가장자리 흔들림이 남습니다. 색은 회장미, 안개 파랑, 크림, 민트, 부드러운 보라, 복숭아, 코랄, 연노랑처럼 달지 않은 파스텔입니다. 토템은 작고 여백은 넓으며, 가늘고 가벼운 패션 잡지풍의 작은 글자가 붙습니다.",
-    "traits": ["파스텔 초현실", "나이브 팝", "꿈의 문장", "수작업 인쇄", "작은 심벌"],
+    "traits": ["파스텔 초현실주의", "서툰 팝아트", "꿈의 엠블럼", "수작업 인쇄", "작은 기호"],
     "good": [
       "꿈이나 동화 느낌이 있는 주인공 하나: 토끼, 튤립, 가로등, 회전목마",
       "색이 부드러워 파스텔로 바꾸기 좋은 사진: 바닷가, 디저트, 꽃집, 해 질 녘 하늘",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "طوطم الباستيل",
-    "tagline": "يحوّل أجدر صورة بالبقاء في لقطتك إلى طوطم صغير بألوان الباستيل، خفيف وفيه شيء من الغرابة.",
+    "name": "نجوم وهلال وشريط · طباعة ريزوغراف · بطاقة أوراكل حالمة",
+    "old_name": "طوطم الباستيل",
+    "open": "يمكن انتقاء أبرز ما في أي صورة عادية وتحويله إلى رمز صغير بألوان الباستيل. يلتف حوله شريط ونجوم وهلال، ويطفو في وسط الورق.",
+    "points": [
+      {
+        "title": "شريط يلفّ ميناءً",
+        "text": "في صورة ميناء الحاويات، تتجمع الحاويات في كومة صغيرة، ويقف هيكل الرافعة الأزرق في الوسط. يسير شريط وردي باهت بمحاذاة الأمواج، ثم يخرج من خلف الرافعة ليحيط بالميناء كله. بفضل التفاف الشريط، يبدو الميناء الصلب والثقيل أخف بكثير.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "هدية تُنتقى من صينية الخَبز",
+        "text": "في صورة الكرواسون المخبوز، يلتف شريط وردي باهت حول قطعة كرواسون، وتعلوه فيونكة. وفي الزاوية اليسرى السفلية قطعة زبدة مزينة بنجوم. تكفي فيونكة فوق قطعة الخبز لتتحول وجبة الصباح العادية إلى هدية.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "الشريط ليس زينة فحسب، بل يحدد لك موضع التركيز: ما يلتف حوله هو البطل. حتى قطعة خبز عادية تبدو كأن أحداً لفّها بعناية حين يلتف حولها شريط زينة. ويمكنك أيضاً رسم مجموعة مفاتيح لبيت جديد؛ فعقدة الشريط تجعلها هدية للانتقال إلى منزل جديد.",
+    "trick_prompt": "استخلص العنصر الأساسي وارسمه رمزاً باليد بألوان الباستيل، يطفو في وسط ورق بلون عاجي دافئ؛ لوّن بأقلام تلوين خشبية وغواش، وأضف حول العنصر الأساسي قليلاً من الشرائط والنجوم والهلال وخطوطاً منحنية رفيعة، مع عبارات قصيرة بخط صغير على الجانبين.",
+    "when": "صور لأشياء يومية أو مشاهد صغيرة: قطعة خبز، أو بضعة أحجار، أو حتى رافعات الميناء، كلها يمكن اختزالها إلى رموز صغيرة.",
+    "tagline": "يحوّل أبرز عنصر يستحق الاحتفاظ به في الصورة إلى طوطم صغير بألوان الباستيل، خفيف وغريب بعض الشيء.",
     "look": "تبقى صورتك، وتُختار صورة واحدة جوهرية تُرسم بأشكال يدوية مبسّطة مستديرة فيها شيء من السذاجة، بخطوط ترتعش قليلاً وغير منتظمة تماماً، كشارة في مجموعة شخصية أو شعار من حلم. قد تدور حولها نجوم أو نباتات أو أشرطة أو رموز هندسية أو أغراض صغيرة، لكنها كلها تحيط بهذه النواة الواحدة. تترك ملامس الأقلام الملوّنة وأقلام الشمع والغواش والطباعة الحريرية والريزوغراف حبيبات الورق وانزياح الألوان وتفاوت الحواف. الألوان باستيل غير مفرطة الحلاوة: وردي رمادي وأزرق ضبابي وكريمي ونعناعي وبنفسجي ناعم وخوخي ومرجاني وأصفر فاتح. الطوطم صغير وسط فراغ واسع، مع حروف رفيعة خفيفة بروح مجلات الأزياء.",
-    "traits": ["سريالية الباستيل", "بوب ساذج", "شعار حالم", "طباعة يدوية", "رمز صغير"],
+    "traits": ["سريالية بألوان الباستيل", "بوب آرت طفولي", "شارة من عالم الأحلام", "طباعة يدوية", "رمز صغير"],
     "good": [
       "عنصر واحد فيه حلم أو حكاية: أرنب، زهرة توليب، عمود إنارة، دوّامة خيول",
       "صور ناعمة الألوان تناسب الباستيل: شاطئ، حلويات، محل زهور، سماء الغسق",

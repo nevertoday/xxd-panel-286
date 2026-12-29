@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 286｜Pastel Totem
+# XXD Panel 286｜Star-and-Moon Ribbon · Risograph Print · Dream Oracle Card
 
 **Turns the one image in your photo most worth keeping into a light, slightly strange pastel totem.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Even an everyday photo has one detail you can pick out and turn into a little pastel emblem. Add ribbon, stars and a moon, and let it float in the middle of the paper.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="A ribbon around the port"><br><strong>A ribbon around the port</strong><br>In the container port image, the sea of containers is drawn as a small cluster, with blue gantry cranes standing in the centre. A pale pink ribbon follows the waves, then loops out from behind the cranes to circle the whole port. That ribbon makes a hard, heavy port feel much lighter.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="A gift from the baking tray"><br><strong>A gift from the baking tray</strong><br>In the croissant image, a pale pink ribbon loops all the way around the bread and ties into a bow above it. There's also a pat of butter with a star on it in the bottom left. That bow alone turns an everyday breakfast into a gift.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The ribbon does more than decorate: it circles the subject. Whoever or whatever it wraps around becomes the main character. Even an ordinary loaf of bread looks thoughtfully wrapped with a ribbon around it. A string of keys for a new home works too; tie a bow and it becomes a housewarming gift.
+
+Copy this line:
+
+> Pick out the core detail and render it as a pastel hand-drawn symbol, floating in the centre of warm off-white paper; colour it with coloured pencil and gouache, then add a small amount of ribbon, stars and a moon, plus fine arcs around the focal point, with short fine lettering on both sides.
+
+**When to use it:** Photos of everyday objects or small scenes: a piece of bread, a few stones, even dock cranes can become little emblems.
+
+**Formerly:** Pastel Totem<br>**Keywords:** Pastel surrealism · Naive pop · Dream emblem · Handmade print · Small symbol
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 286 prompt.
 
-- **What it looks like:** Your photo stays; one core image is chosen and drawn in simplified, rounded, slightly naive hand-drawn forms with gently wobbly, irregular lines, like someone's private collector's badge or a dream emblem. A few stars, plants, ribbons, geometric signs or tiny objects may circle it, but always around that single core. Coloured pencil, crayon, gouache, screen-print and risograph textures leave paper grain, offset colour and uneven edges. The palette is pastel without being sugary: grey rose, misty blue, cream, mint, soft violet, peach, coral and pale yellow. The totem is small in wide whitespace, with thin, light lettering that has a fashion-magazine feel.
-- **Keywords:** Pastel surrealism · Naive pop · Dream emblem · Handmade print · Small symbol
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
